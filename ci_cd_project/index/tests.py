@@ -14,4 +14,6 @@ class IndexTestCase(TestCase):
 
     def test_db(self):
         post = Post.objects.create(title="test post", content='test content')
-        self.assertEqualw(post.title, "test post")
+        self.assertEqual(post.title, "test post")
+
+        
